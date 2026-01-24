@@ -1,7 +1,24 @@
+
+# Core orchestration & workflow
+langgraph
+
+# (Optional / reserved) LLM integration
+# Kept for future intent enrichment or model routing
 langchain
 langchain-openai
-langgraph
+
+# Governance & ITSM integration
 atlassian-python-api
+
+# Configuration & environment management
 python-dotenv
+
+# Typing / validation
 pydantic
+typing-extensions
+
+# UI & observability
 streamlit
+
+requests
+
